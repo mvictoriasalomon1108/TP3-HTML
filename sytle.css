@@ -1,0 +1,27 @@
+header{
+    display: flex;
+}
+
+h1{
+    margin-left: 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav{
+    align-content: center;
+    margin-left: 55%;
+}
+
+a{
+    padding: 20px;
+    font-size: 50px;
+    border: 2px solid black;
+    border-radius: 40%;
+    background-color: greenyellow;
+}
+.info1{
+    display: flex;
+    margin: 30px;
+    justify-content: center;
+    align-items: center;
+}
